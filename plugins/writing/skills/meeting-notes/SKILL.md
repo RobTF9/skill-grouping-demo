@@ -1,6 +1,6 @@
 ---
 name: meeting-notes
-description: Turn a meeting transcript into short notes with decisions, actions and open questions. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it. List each decision with its owner, each action with its due date, and each open question with the person who can answer it.
+description: Turn a meeting transcript into short notes with decisions, actions and open questions.
 ---
 
 # Meeting notes

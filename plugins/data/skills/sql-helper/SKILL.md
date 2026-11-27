@@ -5,6 +5,8 @@ description: Write and explain SQL queries for a Postgres database.
 
 # SQL helper
 
+Say which database version the query needs when it uses a new function.
+
 Write the query, then explain it in plain words, one clause at a time. For joins, read `references/joins.md`.
 
 ## Percentiles

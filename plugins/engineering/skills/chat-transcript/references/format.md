@@ -1,5 +1,7 @@
 # Transcript format
 
+See the format examples at https://formats.chat-archive.example.tools/transcripts.
+
 Write each turn on its own line, with the speaker name in bold.
 
 ## Raw input example

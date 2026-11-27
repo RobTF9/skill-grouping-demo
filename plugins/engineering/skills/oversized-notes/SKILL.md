@@ -1,8 +1,8 @@
 ---
 name: oversized-notes
-description: Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import. Too long to import.
+description: Keep long notes short. The description fits the limit now.
 ---
 
 # Oversized notes
 
-The description is over 1024 characters, so the security check blocks it.
+The description of this skill fits the limit of 1024 characters now.

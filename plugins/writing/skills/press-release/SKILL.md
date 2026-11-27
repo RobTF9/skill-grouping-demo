@@ -1,5 +1,5 @@
 ---
-name: press-release-for-a-product-launch-with-quotes-from-the-founders-and-a-paragraph-about-the-company-and-its-history-and-its-mission
+name: press-release
 description: Write a press release for a product launch.
 ---
 

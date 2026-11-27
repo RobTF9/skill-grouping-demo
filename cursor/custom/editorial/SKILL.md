@@ -5,6 +5,8 @@ description: Edit a draft for clarity, length and tone.
 
 # Editorial
 
+Fix the structure first, then the sentences, then the words.
+
 Cut filler words. Keep the voice of the author. Change only what makes the text clearer.
 
 ## Quotes

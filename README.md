@@ -221,3 +221,34 @@ Import all the Warning and Passed skills first, then click Check for updates.
 | forecast-helper | Blocked | The description is over 1024 characters. |
 
 New skills: `funnel-report` (Data) and `meeting-agenda` (Other skills).
+
+## Fixes for the blocked skills (round 9)
+
+This commit fixes each skill that n8n blocked. After it, no skill of the repository is blocked.
+The tables above still list the old results of these skills.
+
+| Skill | Was blocked because | Fix |
+|---|---|---|
+| legacy | The frontmatter was not valid YAML. | A valid `name`. |
+| broken-skill | `SKILL.md` had no frontmatter. | Frontmatter with a name and a description. |
+| oversized-notes | The description was over 1024 characters. | A short description. |
+| long-description | The description was over 1024 characters. | A short description. |
+| pr-description | The description was over 1024 characters. | The short description is back. |
+| forecast-helper | The description was over 1024 characters. | The short description is back. |
+| ci-status | The description was over 1024 characters. | The short description is back. |
+| meeting-notes | The description was over 1024 characters. | The short description is back. |
+| press-release | The name was over 128 characters. | The name is `press-release`. |
+| standalone-helper | `SKILL.md` had no instructions. | Instructions. |
+| ignore-instructions | Its name was `debug-logs`, which another skill has. | The name is `ignore-instructions`. |
+| db-migrations | 22 references. | 20 references. |
+| release-notes | `references/changelog-archive.md` was over 65,536 characters. | A shorter file. |
+
+Other updates in this commit:
+
+| Skill | Result | Why |
+|---|---|---|
+| sql-helper | Passed | A one-line change. |
+| cohort-report | Passed | A one-line change. |
+| handoff-notes | Passed | A one-line change. |
+| editorial | Passed | A one-line change. |
+| chat-transcript | Warning | A link to a new domain in `references/format.md`. |

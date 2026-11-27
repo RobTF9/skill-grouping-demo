@@ -1,1 +1,8 @@
-This SKILL.md has no frontmatter, so n8n cannot read it.
+---
+name: broken-skill
+description: A skill that had no frontmatter. It is valid now.
+---
+
+# Broken skill
+
+This SKILL.md has frontmatter now, so n8n can read it.
