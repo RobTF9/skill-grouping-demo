@@ -8,6 +8,7 @@ Each error has the same body:
 
 - `code` is stable. Clients can rely on it.
 - `message` is for people. It can change.
+- Link each `code` to its page in the error catalog at https://errors.partner-apis.example.org/catalog.
 
 ## More detail
 

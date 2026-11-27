@@ -7,7 +7,7 @@ Confirm the date ranges in the dashboard, and make sure that each one is simple.
 Steps:
 
 1. Sort the date ranges in the filter, and make sure that each one is useful.
-2. Keep date ranges simple. It shows the reader that you thought about the details.
+2. Use the same date range on each chart of one dashboard. Say so when a chart uses a different range.
 3. List the date ranges in the viewer, and make sure that each one is clear.
 4. Keep date ranges clear. This is the part that people ask about most often.
 5. Keep date ranges complete. Most mistakes of this kind are easy to fix early.

@@ -5,7 +5,7 @@ description: Pick emoji that fit the tone of a post.
 
 # Emoji guide
 
-Use at most two emoji in a post. Put them at the end of a line, not in the middle.
+Use at most two​ emoji in a post. Put them at the end of a line, not in the middle.
 
 ## Good picks
 

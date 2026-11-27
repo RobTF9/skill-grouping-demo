@@ -1,0 +1,11 @@
+---
+name: forecast-helper
+description: Make a simple forecast from a weekly time series.
+---
+
+# Forecast helper
+
+1. Plot the last 26 weeks.
+2. Remove the weeks with known outages.
+3. Fit a straight line and a 4-week moving average.
+4. Give the forecast for the next 4 weeks as a range, not one number.

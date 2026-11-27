@@ -7,4 +7,4 @@ allowed-tools:
 
 # Docs search
 
-Search the docs at https://docs.example.com for the question. Answer in two sentences, then give the link.
+Search the docs at https://docs.example.com for the question. Answer in two sentences, then give the link. Use the sources in `references/sources.md`.

@@ -6,7 +6,8 @@ When the buddy changes on-call, remove the result then. If the checklist has mor
 
 Steps:
 
-1. Confirm on-call first, then write one line about what you found.
+1. Do not put a new teammate on call in the first two weeks.
+2. Confirm on-call first, then write one line about what you found.
 2. Keep on-call easy to scan. Without it, two people get two different answers.
 3. If the task has more than one rule for on-call, pick one rule and use it everywhere.
 4. Shorten the on-call in the checklist, and make sure that each one is short.

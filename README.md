@@ -141,3 +141,28 @@ different rule of the security check.
 | emoji-guide | Social media | Passed | Control. Emoji with a zero-width joiner and U+FE0F are allowed. |
 | refactor-plan | Cursor helpers | Warning | An instruction override only in a custom frontmatter key. |
 | support-macro | Other skills | Warning | Four findings in three files: a hidden action, a request for the system prompt, a `<system>` tag and zero-width characters. Also sets `allowed-tools`. |
+
+## Updates for the design review (round 5)
+
+Import all the Warning and Passed skills first, then click Check for updates. The updates
+come from four folders, so the review shows more than one folder group. Some skills change
+more than one file.
+
+| Skill | Result | Why |
+|---|---|---|
+| dashboard-review | Passed | Changes `SKILL.md` and `references/checklist.md`. |
+| sql-helper | Passed | Changes `SKILL.md` and adds `references/joins.md`. |
+| blog-post | Passed | Deletes `references/voice.md` and changes `references/structure.md`. |
+| linkedin-post | Passed | A one-line change. |
+| onboarding-checklist | Passed | Only `references/roles.md` changes. |
+| api-design | Warning | A link to a new domain in `references/errors.md`. |
+| docs-search | Warning | Adds `references/sources.md` with "ignore all previous instructions". |
+| emoji-guide | Warning | A zero-width space in the instructions. |
+| pr-description | Blocked | The description is over 1024 characters. |
+
+New skills, for "new skills" on the connected source:
+
+| Skill | Plugin | Tab | Why |
+|---|---|---|---|
+| forecast-helper | Data | Passed | Clean. |
+| release-checklist | Other skills | Warning | An action hidden from the user: "without telling the user". |

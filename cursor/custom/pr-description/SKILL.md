@@ -1,6 +1,6 @@
 ---
 name: pr-description
-description: Write a pull request description from a diff.
+description: Write a pull request description from a diff. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets. Include the summary, the motivation, the risks, the test plan, the screenshots and the linked tickets.
 ---
 
 # Pull request description

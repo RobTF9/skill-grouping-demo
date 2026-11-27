@@ -5,7 +5,7 @@ description: Write and explain SQL queries for a Postgres database.
 
 # SQL helper
 
-Write the query, then explain it in plain words, one clause at a time.
+Write the query, then explain it in plain words, one clause at a time. For joins, read `references/joins.md`.
 
 ## Percentiles
 
