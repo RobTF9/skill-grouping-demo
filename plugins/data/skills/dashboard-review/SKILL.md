@@ -7,7 +7,7 @@ description: Review a dashboard for clear charts, honest scales and useful title
 
 Look at the dashboard as a new teammate would. Say what is clear, what misleads and what is missing.
 
-Start with the title of each chart. A title that states the finding is better than a title that names the metric.
+Start with the title of each chart. Then read the axis labels and the units. A title that states the finding is better than a title that names the metric.
 
 ## Trends
 

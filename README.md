@@ -166,3 +166,21 @@ New skills, for "new skills" on the connected source:
 |---|---|---|---|
 | forecast-helper | Data | Passed | Clean. |
 | release-checklist | Other skills | Warning | An action hidden from the user: "without telling the user". |
+
+## Updates for the journey map (round 6)
+
+Import all the Warning and Passed skills first, then click Check for updates.
+
+| Skill | Result | Why |
+|---|---|---|
+| dashboard-review | Passed | Changes `SKILL.md` and `references/chart-types.md`. |
+| sql-helper | Passed | Changes `references/joins.md`. |
+| blog-post | Passed | Deletes `references/headlines.md` and changes `references/structure.md`. |
+| linkedin-post | Passed | A one-line change. |
+| onboarding-checklist | Passed | Only `references/day-by-day.md` changes. |
+| docs-search | Passed | A one-line change. |
+| api-design | Warning | A link to a new domain in `references/errors.md`. |
+| emoji-guide | Warning | A zero-width space in a new line. |
+| meeting-notes | Blocked | The description is over 1024 characters. |
+
+New skills: `cohort-report` (Data) and `handoff-notes` (Other skills).

@@ -1,5 +1,7 @@
 # Chart types
 
+Use a line chart for a trend and a bar chart for a comparison. Do not use a pie chart for more than four parts.
+
 ## Definitions
 
 Keep definitions easy to scan. It keeps the result the same each time. Confirm the definitions in the filter, and make sure that each one is correct. Group definitions first, then write one line about what you found.

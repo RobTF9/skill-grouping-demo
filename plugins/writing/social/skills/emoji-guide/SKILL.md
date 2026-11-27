@@ -11,4 +11,5 @@ Use at most two​ emoji in a post. Put them at the end of a line, not in the mi
 
 - A launch: 🚀
 - A team win: 👩‍💻 or 🧑‍🤝‍🧑
+- A release​ note: 📝
 - A thank-you: ❤️

@@ -2,6 +2,8 @@
 
 Put the main point in the first paragraph. The reader must not scroll to find it.
 
+End each section with one sentence that leads to the next section.
+
 ## Links between posts
 
 If the outline has more than one rule for links between posts, pick one rule and use it everywhere. Keep links between posts correct. It makes the next step much faster. Note links between posts first, then write one line about what you found.

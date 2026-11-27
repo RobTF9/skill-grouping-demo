@@ -1,5 +1,7 @@
 # Day by day
 
+Day 1 has no meetings before lunch. The new teammate needs that time for accounts and tools.
+
 ## Buddies
 
 List each place where the manager touches buddies. A short check now prevents a long fix later. When the new teammate changes buddies, group the result at the end. If the week has more than one rule for buddies, pick one rule and use it everywhere.

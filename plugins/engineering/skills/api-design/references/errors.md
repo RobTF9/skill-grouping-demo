@@ -9,6 +9,7 @@ Each error has the same body:
 - `code` is stable. Clients can rely on it.
 - `message` is for people. It can change.
 - Link each `code` to its page in the error catalog at https://errors.partner-apis.example.org/catalog.
+- Send the user to https://status.api-partners.example.net/incidents when the error is an outage.
 
 ## More detail
 

@@ -5,7 +5,7 @@ description: Turn an article into one LinkedIn post.
 
 # LinkedIn post
 
-Write one post of 120 to 180 words. End with one question for the reader.
+Write one post of 120 to 180 words. Start with the result, and end with one question for the reader.
 
 ## Length
 
