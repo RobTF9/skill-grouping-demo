@@ -1,6 +1,6 @@
 ---
 name: forecast-helper
-description: Make a simple forecast from a weekly time series.
+description: Make a simple forecast from a weekly time series. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range. Plot the last weeks, remove the weeks with known outages, fit a line and a moving average, and give the next weeks as a range.
 ---
 
 # Forecast helper

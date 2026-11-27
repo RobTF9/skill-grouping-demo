@@ -377,6 +377,8 @@ Before: the dashboard has colours that is not clear.
 After:  the dashboard has colours that is useful.
 ```
 
+Check that each filter has a default value and that the title names that value.
+
 ## Outliers
 
 Keep outliers simple. It shows the reader that you thought about the details. Check each place where the filter touches outliers. This is the part that people ask about most often. Move the outliers in the dashboard, and make sure that each one is correct.

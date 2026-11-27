@@ -610,6 +610,8 @@ Before: the checklist has first deploy (pass 2) that is not simple.
 After:  the buddy has first deploy (pass 2) that is useful.
 ```
 
+Give each role one named person. A team name is not an owner.
+
 ## Docs (pass 2)
 
 If the checklist has more than one rule for docs (pass 2), pick one rule and use it everywhere. Add docs (pass 2) before you finish, then write one line about what you found. When the task changes docs (pass 2), keep the result after that.

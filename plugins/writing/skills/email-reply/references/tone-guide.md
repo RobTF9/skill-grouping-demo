@@ -435,6 +435,8 @@ Before: the message has out of office that is not safe.
 After:  the reader has out of office that is easy to change.
 ```
 
+See the examples at https://tone.writing-lab.example.app/email for a formal reply.
+
 ## Dates
 
 Keep dates safe. This saves time for the next person who reads it. Shorten each place where the reader touches dates. Most mistakes of this kind are easy to fix early. Mark each place where the sender touches dates. Without it, two people get two different answers.

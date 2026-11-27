@@ -1,5 +1,7 @@
 # Checklist
 
+Start with the tests. They show what the author thinks the change does.
+
 Use this list for every review. Tick each line in your summary comment.
 
 - Tests cover the change, and they fail without it.
@@ -306,6 +308,8 @@ Example:
 Before: the module has logging that is not specific.
 After:  the module has logging that is safe.
 ```
+
+Check each new log line for personal data.
 
 ## Concurrency
 

@@ -296,6 +296,8 @@ Before: the schema has file uploads that is not easy to change.
 After:  the client has file uploads that is short.
 ```
 
+Return an empty list for a page after the last one. Do not return an error.
+
 ## Field names
 
 Group the field names in the response, and make sure that each one is clear. If the resource has more than one rule for field names, pick one rule and use it everywhere. Find field names then, then write one line about what you found.

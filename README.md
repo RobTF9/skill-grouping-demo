@@ -203,3 +203,21 @@ Import all the Warning and Passed skills first, then click Check for updates.
 | ci-status | Blocked | The description is over 1024 characters. |
 
 New skills: `changelog-check` (Engineering) and `subject-lines` (Writing).
+
+## Updates for a third review (round 8)
+
+Import all the Warning and Passed skills first, then click Check for updates.
+
+| Skill | Result | Why |
+|---|---|---|
+| dashboard-review | Passed | Changes `SKILL.md`, and `references/checklist.md` near its end. |
+| linkedin-post | Passed | A one-line change. |
+| onboarding-checklist | Passed | `references/roles.md` changes near its end. |
+| blog-post | Passed | Only `references/editing-pass.md` changes. |
+| api-design | Passed | `references/paging.md` changes near its end. |
+| code-review | Passed | `references/checklist.md` changes at its start and near its end. |
+| write-tests | Warning | A link to a new domain in `SKILL.md`. |
+| email-reply | Warning | A link to a new domain near the end of `references/tone-guide.md`. |
+| forecast-helper | Blocked | The description is over 1024 characters. |
+
+New skills: `funnel-report` (Data) and `meeting-agenda` (Other skills).

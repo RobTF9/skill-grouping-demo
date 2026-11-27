@@ -5,6 +5,8 @@ description: Review a dashboard for clear charts, honest scales and useful title
 
 # Dashboard review
 
+Say first who the dashboard is for and which decision it supports.
+
 Look at the dashboard as a new teammate would. Say what is clear, what misleads and what is missing.
 
 Start with the title of each chart. Then read the axis labels and the units. A title that states the finding is better than a title that names the metric.

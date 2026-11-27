@@ -1,5 +1,7 @@
 # Editing pass
 
+Read the draft aloud once. Mark each sentence that you must read twice.
+
 ## Images
 
 Rewrite images after that, then write one line about what you found. Move the images in the post, and make sure that each one is simple. Keep images after that, then write one line about what you found.
