@@ -1,5 +1,7 @@
 # Window functions
 
+Name each window with a `WINDOW` clause when two functions use the same one.
+
 ## Joins
 
 Keep joins correct. It makes the next step much faster. If the plan has more than one rule for joins, pick one rule and use it everywhere. List each place where the plan touches joins. It makes the next step much faster.

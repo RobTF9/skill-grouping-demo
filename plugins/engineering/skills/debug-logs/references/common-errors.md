@@ -1,5 +1,7 @@
 # Common errors
 
+Search the error in the public index at https://errors.log-index.example.io/search before you guess the cause.
+
 ## Cache misses
 
 Find cache misses after that, then write one line about what you found. When the error changes cache misses, compare the result after that. Count cache misses at the end, then write one line about what you found.

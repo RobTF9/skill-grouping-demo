@@ -5,6 +5,8 @@ description: Write a short FAQ from support tickets.
 
 # FAQ writer
 
+Take the tone from the style page at https://style.help-center.example.dev/faq.
+
 Group the tickets by question. Write one answer for each group.
 
 ## Rules

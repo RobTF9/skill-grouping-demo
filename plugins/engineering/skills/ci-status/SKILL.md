@@ -1,6 +1,6 @@
 ---
 name: ci-status
-description: Get the status of the latest CI run for a branch.
+description: Report the status of the CI run for a branch. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error. Say which jobs passed, which jobs failed, which jobs did not start, and which step of each failed job has the error.
 ---
 
 # CI status

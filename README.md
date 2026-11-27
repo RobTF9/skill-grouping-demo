@@ -184,3 +184,22 @@ Import all the Warning and Passed skills first, then click Check for updates.
 | meeting-notes | Blocked | The description is over 1024 characters. |
 
 New skills: `cohort-report` (Data) and `handoff-notes` (Other skills).
+
+## Updates for a second review (round 7)
+
+Import all the Warning and Passed skills first, then click Check for updates.
+
+| Skill | Result | Why |
+|---|---|---|
+| cohort-report | Passed | A new step in `SKILL.md`. |
+| forecast-helper | Passed | Changes `SKILL.md` and adds `references/seasonality.md`. |
+| sql-helper | Passed | Deletes `references/cohorts.md` and changes `references/window-functions.md`. |
+| write-tests | Passed | A one-line change. |
+| email-reply | Passed | Only `references/openers.md` changes. |
+| handoff-notes | Passed | A new step in `SKILL.md`. |
+| editorial | Passed | Only `references/style-rules.md` changes. |
+| debug-logs | Warning | A link to a new domain in `references/common-errors.md`. |
+| faq-writer | Warning | A link to a new domain in `SKILL.md`. |
+| ci-status | Blocked | The description is over 1024 characters. |
+
+New skills: `changelog-check` (Engineering) and `subject-lines` (Writing).

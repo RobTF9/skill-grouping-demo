@@ -1,5 +1,7 @@
 # Style rules
 
+Use one term for one thing in the whole text.
+
 ## Long sentences
 
 If the author has more than one rule for long sentences, pick one rule and use it everywhere. Note the long sentences in the author, and make sure that each one is easy to change. Name each place where the paragraph touches long sentences. Most mistakes of this kind are easy to fix early.

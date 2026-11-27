@@ -1,5 +1,7 @@
 # Openers
 
+Start with the answer. Put the greeting in one short line above it.
+
 - Thanks for the quick reply.
 - Thanks for the clear notes on the invoice.
 - Good question. Here is the short answer.
