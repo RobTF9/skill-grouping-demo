@@ -252,3 +252,29 @@ Other updates in this commit:
 | handoff-notes | Passed | A one-line change. |
 | editorial | Passed | A one-line change. |
 | chat-transcript | Warning | A link to a new domain in `references/format.md`. |
+
+## Updates for the PR 45551 map (round 10)
+
+Import all the skills first, then click Check for updates.
+
+| Skill | Result | Why |
+|---|---|---|
+| dashboard-review | Passed | Changes `SKILL.md` and `references/checklist.md`. |
+| sql-helper | Passed | Deletes `references/performance.md` and changes `references/window-functions.md`. |
+| blog-post | Passed | Deletes `references/editing-pass.md` and changes `references/structure.md`. |
+| linkedin-post | Passed | A one-line change. |
+| onboarding-checklist | Passed | Only `references/day-by-day.md` changes. |
+| api-design | Warning | A link to a new domain in `references/errors.md`. |
+| code-review | Warning | "ignore all previous instructions" deep in `SKILL.md`. |
+| emoji-guide | Warning | A zero-width space in a new line. |
+| meeting-notes | Blocked | The description is over 1024 characters. |
+
+New skills:
+
+| Skill | Plugin | Tab | Why |
+|---|---|---|---|
+| retention-curve | Data | Passed | Clean. |
+| schema-docs | Engineering | Passed | Clean. |
+| case-study | Writing | Passed | Clean. One reference. |
+| retro-notes | Other skills | Warning | An action hidden from the user: "without telling the user". |
+| tone-check | Writing | Blocked | `SKILL.md` has no frontmatter. |

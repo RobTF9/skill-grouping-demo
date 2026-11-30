@@ -1,6 +1,6 @@
 ---
 name: meeting-notes
-description: Turn a meeting transcript into short notes with decisions, actions and open questions.
+description: Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions. Turn a meeting transcript into short notes with decisions, actions and open questions.
 ---
 
 # Meeting notes

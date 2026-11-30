@@ -598,6 +598,9 @@ Keep the maps in the panel, and make sure that each one is easy to scan. If the 
 Steps:
 
 1. Keep each place where the dashboard touches maps. Without it, two people get two different answers.
+
+Check that each chart has a title and a unit. A chart with no unit is hard to read.
+
 2. Remove maps then, then write one line about what you found.
 3. List the maps in the filter, and make sure that each one is easy to change.
 4. Rewrite the maps in the filter, and make sure that each one is easy to scan.

@@ -403,6 +403,9 @@ Steps:
 | product news is easy to test | Yes, in each place | Only in some places |
 | product news is consistent | Yes, in each place | Only in some places |
 
+Put the most important fact in the first sentence of each section.
+Keep each section under 200 words.
+End each section with one line that leads to the next section.
 Example:
 
 ```text
@@ -615,7 +618,7 @@ After:  the draft has headlines (pass 2) that is easy to scan.
 
 ## Summaries (pass 2)
 
-Move each place where the outline touches summaries (pass 2). This is the part that people ask about most often. When the reader changes summaries (pass 2), add the result at the end. Keep summaries (pass 2) easy to test. This saves time for the next person who reads it.
+Read the post aloud once. Remove each sentence that does not help the reader.
 
 Steps:
 

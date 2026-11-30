@@ -198,6 +198,9 @@ Steps:
 3. Shorten the field names in the endpoint, and make sure that each one is simple.
 4. Join each place where the endpoint touches field names. A short check now prevents a long fix later.
 5. When the schema changes field names, mark the result at the end.
+
+For more error codes, read https://api-guides.acme-tools.example/errors.
+
 6. If the schema has more than one rule for field names, pick one rule and use it everywhere.
 7. When the resource changes field names, add the result first.
 8. Keep field names complete. A short check now prevents a long fix later.

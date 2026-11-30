@@ -298,6 +298,11 @@ Note the first review in the checklist, and make sure that each one is easy to t
 
 Steps:
 
+
+## Day 3
+
+Pair the new person with a buddy for one task. Ask for one question that the docs did not answer.
+
 1. If the manager has more than one rule for first review, pick one rule and use it everywhere.
 2. Add the first review in the checklist, and make sure that each one is simple.
 3. If the task has more than one rule for first review, pick one rule and use it everywhere.

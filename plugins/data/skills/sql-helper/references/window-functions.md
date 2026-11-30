@@ -298,6 +298,11 @@ Split time zones before you finish, then write one line about what you found. If
 
 Steps:
 
+
+## Running totals
+
+Use `SUM(...) OVER (ORDER BY day)` for a running total. Add a `PARTITION BY` for each group.
+
 1. Name each place where the result touches time zones. It shows the reader that you thought about the details.
 2. Count each place where the result touches time zones. This saves time for the next person who reads it.
 3. Check each place where the column touches time zones. A short check now prevents a long fix later.

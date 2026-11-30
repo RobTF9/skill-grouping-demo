@@ -191,7 +191,7 @@ Steps:
 
 | Check | Good | Needs work |
 |---|---|---|
-| drill-downs is complete | Yes, in each place | Only in some places |
+| Each filter shows its current value | Yes, in each place | Only in some places |
 | drill-downs is short | Yes, in each place | Only in some places |
 | drill-downs is easy to test | Yes, in each place | Only in some places |
 | drill-downs is consistent | Yes, in each place | Only in some places |

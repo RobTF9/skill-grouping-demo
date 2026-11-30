@@ -7,7 +7,7 @@ description: Turn an article into one LinkedIn post.
 
 Use no more than three line breaks before the first full sentence.
 
-Write one post of 120 to 180 words. Start with the result, and end with one question for the reader.
+Write a post that a reader can read in 30 seconds. Put the hook in the first line.
 
 ## Length
 
